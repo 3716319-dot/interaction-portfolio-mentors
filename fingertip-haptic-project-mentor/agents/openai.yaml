@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fingertip Haptic Project Mentor"
+  short_description: "Mentor evidence-driven HCI portfolio work on fingertip haptic wearables"
+  default_prompt: "Use $fingertip-haptic-project-mentor to help me plan, prototype, test, or narrate an evidence-driven HCI portfolio project involving a fingertip tactile wearable."
